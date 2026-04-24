@@ -1,8 +1,8 @@
 # Achers MySpace
 
-A Wagtail CMS website for a rock band, styled with an old-school MySpace, with newsletter integration.
+A Wagtail CMS website for a rock band, styled with an old-school MySpace aesthetic, with newsletter integration.
 
-The project is tailored for London indie rock band [Achers](https://achers.org), but with few adjustments can be used anywhere. 
+The project is tailored for London indie rock band [Achers](https://achers.org), but with a few adjustments can be used for any band or artist website.
 
 ## Features
 
@@ -265,6 +265,6 @@ When blog posts are published with the "Send e-mail" checkbox enabled, the syste
 
 ## Usage & License
 
-This project is open source and free to use. Feel free to copy, modify, and adapt it for your own band or personal website. No attribution required, though it's appreciated!
+This project is open source and free to use. Feel free to copy, modify, and adapt it for your own band or personal website. No attribution is required, though it's always appreciated!
 
 **License**: MIT
